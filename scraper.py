@@ -37,4 +37,4 @@ for cab in cabanas:
 # Exportar a CSV
 df = pd.DataFrame(data) # Creo un dataframe de data.
 df.to_csv("cabanas.csv", index=False) # Creo el csv en base al df.
-print("Archivo cabanas.csv generado con", len(df), "registros")
+print("Archivo cabanas.csv generado con", len(df), "registros") # Print final.
